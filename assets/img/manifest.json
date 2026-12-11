@@ -1,0 +1,105 @@
+{
+ "set": "b77",
+ "pictures": [
+  {
+   "file": "s01-never-sure.jpg",
+   "slide": 1,
+   "set": "b77",
+   "source_png": "01.png",
+   "source_sha256": "c29490e38a10abd6db50bc27077c37d151bad3b4aeef1bc0ac0009d7e6521dc7",
+   "picture_sha256": "8ddafc97e937cf0ffe6b4590b099d450b5631c69c26140f2a727cfa4ce93d299",
+   "headline": "Never sure how to pose?",
+   "subline": "Step into the outline."
+  },
+  {
+   "file": "s02-where-to-stand.jpg",
+   "slide": 2,
+   "set": "b77",
+   "source_png": "02.png",
+   "source_sha256": "01a5096aed7162fcf8f8b327c5f5eaf3b3d1a368a7cf618cc2f266424b7bb557",
+   "picture_sha256": "8b475fb468506abb26df9e500ae096635a8548e75e2e51c6b75f888847b3e3af",
+   "headline": "Know exactly where to stand",
+   "subline": "A translucent outline on your live camera."
+  },
+  {
+   "file": "s03-pose-and-shoot-alone.jpg",
+   "slide": 3,
+   "set": "b77",
+   "source_png": "03.png",
+   "source_sha256": "c0cad87b39f5a2c85138729a2f619aa07d2df1801510095a039d1bfa065af2d8",
+   "picture_sha256": "1f29310736ec7be9b3dd79d746b31ef0033fb1a00df959485bd9192bae3dc035",
+   "headline": "Pose and shoot alone",
+   "subline": "Timer up to 20 seconds, three shots in a row, countdown signal."
+  },
+  {
+   "file": "s04-1000-poses.jpg",
+   "slide": 4,
+   "set": "b77",
+   "source_png": "04.png",
+   "source_sha256": "6c4dbe7b71773f0bfa841410754dc947667d0dfac00a87be34351969a3182a7b",
+   "picture_sha256": "07c44e38ea68f6d5faa5bd2b326fcfd3749f55b21486089afa2dde9b7e40aa82",
+   "headline": "1,000+ poses to choose from",
+   "subline": "Start with 40. More with Premium."
+  },
+  {
+   "file": "s05-couple.jpg",
+   "slide": 5,
+   "set": "b77",
+   "source_png": "05.png",
+   "source_sha256": "2f479ddfd77af801b4f7fc1e8c7b537b857561758dd0ce3258f5a0855ec68a90",
+   "picture_sha256": "d514ff52ab7f422c51ececc0ea43403268460a3c8ca87754b5188869e4028ac2",
+   "headline": "Couple photos that feel natural",
+   "subline": "One outline for two. Line up together."
+  },
+  {
+   "file": "s06-group.jpg",
+   "slide": 6,
+   "set": "b77",
+   "source_png": "06.png",
+   "source_sha256": "5b5e1a6aa785215599304472ac2981b8f28861b7713049377a900a16abd56964",
+   "picture_sha256": "7c33441a2d5212d790660ad5066512f816beda2bd5566a4270c95e7dccc2164f",
+   "headline": "Group shots without the chaos",
+   "subline": "Everyone sees where to stand."
+  },
+  {
+   "file": "s07-selfie.jpg",
+   "slide": 7,
+   "set": "b77",
+   "source_png": "07.png",
+   "source_sha256": "9f66d0fcf340cb5eecc87bb6ca46d9931dfc32a8e4a96df039a94f1626291e5d",
+   "picture_sha256": "5a6d9fbfc423b0912b8242bfd9a578d863f089ba051187478a22a75aa45df7b5",
+   "headline": "Selfies that look planned",
+   "subline": "Front camera and mirror poses."
+  },
+  {
+   "file": "s08-women-and-men.jpg",
+   "slide": 8,
+   "set": "b77",
+   "source_png": "08.png",
+   "source_sha256": "16f0e696548f20c4b269e005d3513d3505fa23942df47aa78066f7d47532dc4e",
+   "picture_sha256": "5a8167e53ececa88f766c8a160406ab3bc6e434bfc9ee65da0f2e0a621a55d38",
+   "headline": "Poses for women and men",
+   "subline": "Solo, couple and group."
+  },
+  {
+   "file": "s09-watch.jpg",
+   "slide": 9,
+   "set": "b77",
+   "source_png": "09.png",
+   "source_sha256": "39ad226ba93e7a223033bf3f56e792d5ed77218cb2fbb15cb6fc1096c8f88d0c",
+   "picture_sha256": "9dc50c06952eec6f53e9c279f4b1aa2ff8619903e7ff97ee1fa307ce273ac777",
+   "headline": "See the frame from your wrist",
+   "subline": "The person posing sees the preview and taps the shutter on the Apple Watch."
+  },
+  {
+   "file": "s10-picture-or-figure.jpg",
+   "slide": 10,
+   "set": "b77",
+   "source_png": "10.png",
+   "source_sha256": "3b824d775fdc84ea5a0d0c5e3f919bac0a239c64154988c16e356f046d7d4793",
+   "picture_sha256": "5b6124492e1bdde2576c6a7973d8a507cde5628c0e24f42b1de72d0af1cc68d3",
+   "headline": "Picture or figure: you choose",
+   "subline": "Most poses have both. Pick what sits behind your outline."
+  }
+ ]
+}
